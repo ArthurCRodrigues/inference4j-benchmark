@@ -6,7 +6,7 @@ Run 2026-12-17. One recognizer per JVM / Python process, sequential.
 
 - Machine: 12th Gen Intel(R) Core(TM) i5-12400 (12 logical cores), 31 GB, Linux 7.3.8-200.fc44.x86_64 (amd64). The PyTorch
   reference ran on its NVIDIA GeForce GTX 1650; everything else on the CPU.
-- Java: OpenJDK 64-Bit Server VM 25.0.5.1+2; inference4j-core built from the branch of inference4j#273 (0d4abc0) via
+- Java: OpenJDK 64-Bit Server VM 25.0.5.1+2; inference4j-core built from the branch of inference4j#273 (d734f89) via
   `publishToMavenLocal -Pversion=0.16.0-trocr128`; ONNX Runtime Java 1.28.0, CPU EP.
 - Python: 3.12.13, transformers 4.57.6, torch 2.16.0 (CUDA), Pillow 13.0.0, datasets 3.6.0, jiwer 3.1.0.
 - ORT threads (Java): intra-op 4, inter-op 1.
